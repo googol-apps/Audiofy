@@ -38,5 +38,6 @@ android {
 
 dependencies {
     implementation(project(":app"))
+    implementation(libs.androidx.media3.exoplayer)
     implementation(libs.nextlib) // To add media3 software decoders and extensions
 }
